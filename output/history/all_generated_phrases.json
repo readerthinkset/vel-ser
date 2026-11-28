@@ -26648,7 +26648,28 @@
       "transliteration": "Pojacaj malo, molim te.",
       "category": "Music",
       "generated_at": "2026-11-28T11:33:10.956268"
+    },
+    {
+      "english": "Dawn arrives quietly, behind the hills.",
+      "serbian": "Svitа dolazi tiho, iza brda.",
+      "transliteration": "Svit-a dolazi tiho, iza brda.",
+      "category": "Nature",
+      "generated_at": "2026-11-28T17:52:31.876033"
+    },
+    {
+      "english": "The sky clears, after the storm.",
+      "serbian": "Nebо se razvedri, posle oluje.",
+      "transliteration": "Nebo se razvedri, posle oluje.",
+      "category": "Nature",
+      "generated_at": "2026-11-28T17:52:31.876047"
+    },
+    {
+      "english": "I smell rain in the air.",
+      "serbian": "Osećam miris kiše u vazduhu.",
+      "transliteration": "Osećam miris kiše u vazduhu.",
+      "category": "Nature",
+      "generated_at": "2026-11-28T17:52:31.876049"
     }
   ],
-  "last_updated": "2026-11-28T11:33:10.956270"
+  "last_updated": "2026-11-28T17:52:31.876051"
 }
