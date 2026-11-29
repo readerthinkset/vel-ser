@@ -26669,7 +26669,28 @@
       "transliteration": "Osećam miris kiše u vazduhu.",
       "category": "Nature",
       "generated_at": "2026-11-28T17:52:31.876049"
+    },
+    {
+      "english": "I have one key for today.",
+      "serbian": "Imam jedan ključ za danas.",
+      "transliteration": "Imam jedan kljuc za danas.",
+      "category": "Numbers",
+      "generated_at": "2026-11-29T02:56:14.060394"
+    },
+    {
+      "english": "Bring me two cups of tea.",
+      "serbian": "Donesi mi dve šolje čaja.",
+      "transliteration": "Donesi mi dve šolje caja.",
+      "category": "Numbers",
+      "generated_at": "2026-11-29T02:56:14.060411"
+    },
+    {
+      "english": "We need three tickets for tonight.",
+      "serbian": "Treba nam tri karte za večeras.",
+      "transliteration": "Treba nam tri karte za vecheras.",
+      "category": "Numbers",
+      "generated_at": "2026-11-29T02:56:14.060413"
     }
   ],
-  "last_updated": "2026-11-28T17:52:31.876051"
+  "last_updated": "2026-11-29T02:56:14.060415"
 }
