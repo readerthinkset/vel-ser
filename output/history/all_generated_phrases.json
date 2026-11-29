@@ -26711,7 +26711,28 @@
       "transliteration": "Pojavi se opet, i budi ponosan.",
       "category": "Perseverance",
       "generated_at": "2026-11-29T11:44:51.876677"
+    },
+    {
+      "english": "You can do it, right now.",
+      "serbian": "Možeš to, baš sada.",
+      "transliteration": "Mo-žeš to, baš sa-da",
+      "category": "Confidence",
+      "generated_at": "2026-11-29T18:24:24.976484"
+    },
+    {
+      "english": "Say it calmly, then move on.",
+      "serbian": "Reci mirno, pa nastavi.",
+      "transliteration": "Re-ci mi-rno, pa na-sta-vi",
+      "category": "Confidence",
+      "generated_at": "2026-11-29T18:24:24.976521"
+    },
+    {
+      "english": "Slow words help you sound natural.",
+      "serbian": "Spore reči zvuče prirodno.",
+      "transliteration": "Spo-re re-či zvu-če pri-rod-no",
+      "category": "Confidence",
+      "generated_at": "2026-11-29T18:24:24.976525"
     }
   ],
-  "last_updated": "2026-11-29T11:44:51.876679"
+  "last_updated": "2026-11-29T18:24:24.976526"
 }
