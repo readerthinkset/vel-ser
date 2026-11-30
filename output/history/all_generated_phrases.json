@@ -26732,7 +26732,28 @@
       "transliteration": "Spo-re re-či zvu-če pri-rod-no",
       "category": "Confidence",
       "generated_at": "2026-11-29T18:24:24.976525"
+    },
+    {
+      "english": "Celebrate Slava, family gathers for dinner.",
+      "serbian": "Slava, porodica se okuplja za ručak.",
+      "transliteration": "Slava, porodica se okuplja za rucak",
+      "category": "Culture",
+      "generated_at": "2026-11-30T03:16:38.040289"
+    },
+    {
+      "english": "Try ajvar, spread it on warm bread.",
+      "serbian": "Probaj ajvar, namaži na vruć hleb.",
+      "transliteration": "Probaj ajvar, namazi na vruc hleb",
+      "category": "Culture",
+      "generated_at": "2026-11-30T03:16:38.040301"
+    },
+    {
+      "english": "Listen closely, people talk with warmth.",
+      "serbian": "Slušaj pažljivo, ljudi govore toplim tonom.",
+      "transliteration": "Slusaj pazljivo, ljudi govore toplim tonom",
+      "category": "Culture",
+      "generated_at": "2026-11-30T03:16:38.040303"
     }
   ],
-  "last_updated": "2026-11-29T18:24:24.976526"
+  "last_updated": "2026-11-30T03:16:38.040305"
 }
