@@ -26816,7 +26816,28 @@
       "transliteration": "Kakvo je stanje tvojih zadataka?",
       "category": "Work",
       "generated_at": "2026-12-01T20:55:58.021448"
+    },
+    {
+      "english": "Hi, I’m new here, sorry.",
+      "serbian": "Zdravo, tek sam stigao, izvinite.",
+      "transliteration": "Zdravo, tek sam stigao, izvinite.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-02T07:23:55.397145"
+    },
+    {
+      "english": "I don’t understand, can you help?",
+      "serbian": "Ne razumem, možete li mi pomoći?",
+      "transliteration": "Ne razumem, možete li mi pomoći?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-02T07:23:55.397163"
+    },
+    {
+      "english": "Where can I buy water?",
+      "serbian": "Gde mogu da kupim vodu?",
+      "transliteration": "Gde mogu da kupim vodu?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-02T07:23:55.397165"
     }
   ],
-  "last_updated": "2026-12-01T20:55:58.021452"
+  "last_updated": "2026-12-02T07:23:55.397167"
 }
