@@ -26900,7 +26900,28 @@
       "transliteration": "Ove minđuše lepo idu uz moju kombinaciju.",
       "category": "Clothes",
       "generated_at": "2026-12-03T12:09:40.770187"
+    },
+    {
+      "english": "Do you have this in stock?",
+      "serbian": "Da li imate ovo na stanju?",
+      "transliteration": "Da li imate ovo na stanju?",
+      "category": "Shopping",
+      "generated_at": "2026-12-03T21:28:25.026993"
+    },
+    {
+      "english": "Can I pay by card here?",
+      "serbian": "Mogu li da platim karticom ovde?",
+      "transliteration": "Mogu li da platim karticom ovde?",
+      "category": "Shopping",
+      "generated_at": "2026-12-03T21:28:25.027011"
+    },
+    {
+      "english": "Is there a sale on today?",
+      "serbian": "Da li je danas neka akcija?",
+      "transliteration": "Da li je danas neka akcija?",
+      "category": "Shopping",
+      "generated_at": "2026-12-03T21:28:25.027012"
     }
   ],
-  "last_updated": "2026-12-03T12:09:40.770189"
+  "last_updated": "2026-12-03T21:28:25.027014"
 }
