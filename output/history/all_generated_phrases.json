@@ -26879,7 +26879,28 @@
       "transliteration": "Dobre vesti mi opuste srce.",
       "category": "Happiness",
       "generated_at": "2026-12-03T02:04:52.251863"
+    },
+    {
+      "english": "This dress flatters me so much.",
+      "serbian": "Ova haljina mi baš prija.",
+      "transliteration": "Ova haljina mi baš prija.",
+      "category": "Clothes",
+      "generated_at": "2026-12-03T12:09:40.770167"
+    },
+    {
+      "english": "That blazer fits your shoulders perfectly.",
+      "serbian": "Taj sako ti savršeno leži na ramenima.",
+      "transliteration": "Taj sako ti savršeno leži na ramenima.",
+      "category": "Clothes",
+      "generated_at": "2026-12-03T12:09:40.770185"
+    },
+    {
+      "english": "These earrings match my outfit nicely.",
+      "serbian": "Ove minđuše lepo idu uz moju kombinaciju.",
+      "transliteration": "Ove minđuše lepo idu uz moju kombinaciju.",
+      "category": "Clothes",
+      "generated_at": "2026-12-03T12:09:40.770187"
     }
   ],
-  "last_updated": "2026-12-03T02:04:52.251865"
+  "last_updated": "2026-12-03T12:09:40.770189"
 }
