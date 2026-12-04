@@ -26921,7 +26921,28 @@
       "transliteration": "Da li je danas neka akcija?",
       "category": "Shopping",
       "generated_at": "2026-12-03T21:28:25.027012"
+    },
+    {
+      "english": "Hope, even on hard days.",
+      "serbian": "Nadaj se, i kad je teško.",
+      "transliteration": "Nadaj se, i kad je teško.",
+      "category": "Hope",
+      "generated_at": "2026-12-04T04:04:42.303785"
+    },
+    {
+      "english": "Tomorrow can be better, trust that.",
+      "serbian": "Sutra može biti bolje, veruj.",
+      "transliteration": "Sutra može biti bolje, veruj.",
+      "category": "Hope",
+      "generated_at": "2026-12-04T04:04:42.303798"
+    },
+    {
+      "english": "Take a breath, hope is near.",
+      "serbian": "Udahni, nada je blizu.",
+      "transliteration": "Udahni, nada je blizu.",
+      "category": "Hope",
+      "generated_at": "2026-12-04T04:04:42.303800"
     }
   ],
-  "last_updated": "2026-12-03T21:28:25.027014"
+  "last_updated": "2026-12-04T04:04:42.303802"
 }
