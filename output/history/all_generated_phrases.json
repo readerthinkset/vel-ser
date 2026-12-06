@@ -27068,7 +27068,28 @@
       "transliteration": "Toplo sunce se vratilo, hvala Bogu.",
       "category": "Weather",
       "generated_at": "2026-12-06T03:08:36.519101"
+    },
+    {
+      "english": "Thanks for being so considerate, today.",
+      "serbian": "Hvala ti što si danas toliko pažljiv.",
+      "transliteration": "Hvala ti što si danas toliko pažljiv.",
+      "category": "Kindness",
+      "generated_at": "2026-12-06T11:39:57.070929"
+    },
+    {
+      "english": "Can I help you with that, friend?",
+      "serbian": "Mogu li da ti pomognem, druže?",
+      "transliteration": "Mogu li da ti pomognem, druže?",
+      "category": "Kindness",
+      "generated_at": "2026-12-06T11:39:57.070945"
+    },
+    {
+      "english": "You handled that with real patience.",
+      "serbian": "Ti si to rešio baš strpljivo.",
+      "transliteration": "Ti si to rešio baš strpljivo.",
+      "category": "Kindness",
+      "generated_at": "2026-12-06T11:39:57.070947"
     }
   ],
-  "last_updated": "2026-12-06T03:08:36.519103"
+  "last_updated": "2026-12-06T11:39:57.070948"
 }
