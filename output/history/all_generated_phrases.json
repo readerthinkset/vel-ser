@@ -27047,7 +27047,28 @@
       "transliteration": "Tražim pomoc bez oklijevanja.",
       "category": "Self Improvement",
       "generated_at": "2026-12-05T18:31:30.558569"
+    },
+    {
+      "english": "Rain is coming, I can feel it.",
+      "serbian": "Kiša dolazi, osećam je u vazduhu.",
+      "transliteration": "Kisha dolazi, osećam je u vazduhu.",
+      "category": "Weather",
+      "generated_at": "2026-12-06T03:08:36.519081"
+    },
+    {
+      "english": "The clouds moved in fast, today.",
+      "serbian": "Oblaci su navukli brzo, danas.",
+      "transliteration": "Oblaci su navukli brzo, danas.",
+      "category": "Weather",
+      "generated_at": "2026-12-06T03:08:36.519100"
+    },
+    {
+      "english": "Warm sun is back, thank goodness.",
+      "serbian": "Toplo sunce se vratilo, hvala Bogu.",
+      "transliteration": "Toplo sunce se vratilo, hvala Bogu.",
+      "category": "Weather",
+      "generated_at": "2026-12-06T03:08:36.519101"
     }
   ],
-  "last_updated": "2026-12-05T18:31:30.558571"
+  "last_updated": "2026-12-06T03:08:36.519103"
 }
