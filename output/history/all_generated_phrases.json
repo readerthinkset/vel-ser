@@ -27089,7 +27089,28 @@
       "transliteration": "Ti si to rešio baš strpljivo.",
       "category": "Kindness",
       "generated_at": "2026-12-06T11:39:57.070947"
+    },
+    {
+      "english": "I feel a little nervous, just now.",
+      "serbian": "Malo sam nervozan, baš sad.",
+      "transliteration": "Malo sam nervozan, baš sad.",
+      "category": "Feelings",
+      "generated_at": "2026-12-06T18:23:16.963879"
+    },
+    {
+      "english": "Right now, I feel surprisingly calm.",
+      "serbian": "Trenutno se osećam iznenađujuće mirno.",
+      "transliteration": "Trenutno se osećam iznenađujuće mirno.",
+      "category": "Feelings",
+      "generated_at": "2026-12-06T18:23:16.963893"
+    },
+    {
+      "english": "A small wave of joy hits me.",
+      "serbian": "Pogodi me mala talas radosti.",
+      "transliteration": "Pogodi me mala talas radosti.",
+      "category": "Feelings",
+      "generated_at": "2026-12-06T18:23:16.963894"
     }
   ],
-  "last_updated": "2026-12-06T11:39:57.070948"
+  "last_updated": "2026-12-06T18:23:16.963895"
 }
