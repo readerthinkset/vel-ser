@@ -27152,7 +27152,28 @@
       "transliteration": "Uhvatio sam se za zglob, boli",
       "category": "Body Parts",
       "generated_at": "2026-12-07T13:00:00.050265"
+    },
+    {
+      "english": "I sit up, and stretch my arms.",
+      "serbian": "Sednem, pa ispružim ruke.",
+      "transliteration": "Sednem, pa ispružim ruke.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-07T23:27:19.207306"
+    },
+    {
+      "english": "I take a sip of water first.",
+      "serbian": "Prvo popijem gutljaj vode.",
+      "transliteration": "Prvo popijem gutljaj vode.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-07T23:27:19.207320"
+    },
+    {
+      "english": "I wash my face, feeling awake now.",
+      "serbian": "Umijem se, sad sam budan.",
+      "transliteration": "Umijem se, sad sam budan.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-07T23:27:19.207321"
     }
   ],
-  "last_updated": "2026-12-07T13:00:00.050268"
+  "last_updated": "2026-12-07T23:27:19.207322"
 }
