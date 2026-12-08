@@ -27194,7 +27194,28 @@
       "transliteration": "Ne staj, i jed-na re-če-ni-ca zna-či.",
       "category": "Motivation",
       "generated_at": "2026-12-08T07:31:05.718949"
+    },
+    {
+      "english": "Hi there, how do you say this?",
+      "serbian": "Ćao, kako se to kaže?",
+      "transliteration": "Chao, kako se to kae?",
+      "category": "Greetings",
+      "generated_at": "2026-12-08T14:09:02.924127"
+    },
+    {
+      "english": "Hello, welcome—let's start gently.",
+      "serbian": "Zdravo, dobrodošao—krenimo polako.",
+      "transliteration": "Zdravo, dobrodoshao—krenimo polako.",
+      "category": "Greetings",
+      "generated_at": "2026-12-08T14:09:02.924144"
+    },
+    {
+      "english": "Good to see you, again.",
+      "serbian": "Drago mi je da te vidim opet.",
+      "transliteration": "Drago mi je da te vidim opet.",
+      "category": "Greetings",
+      "generated_at": "2026-12-08T14:09:02.924146"
     }
   ],
-  "last_updated": "2026-12-08T07:31:05.718950"
+  "last_updated": "2026-12-08T14:09:02.924148"
 }
