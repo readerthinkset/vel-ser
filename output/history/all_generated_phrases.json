@@ -27257,7 +27257,28 @@
       "transliteration": "Budi tvrdoglav kad su ciljevi u pitanju.",
       "category": "Strength",
       "generated_at": "2026-12-09T06:53:09.638464"
+    },
+    {
+      "english": "Drink water, ease your body.",
+      "serbian": "Popij vodu, olakšaj telu.",
+      "transliteration": "Popiy vodu, olakšay telu.",
+      "category": "Health",
+      "generated_at": "2026-12-09T16:18:11.420200"
+    },
+    {
+      "english": "Eat slowly, help digestion work.",
+      "serbian": "Jedite polako, probava će lakše.",
+      "transliteration": "Jedite polako, probava će lakše.",
+      "category": "Health",
+      "generated_at": "2026-12-09T16:18:11.420211"
+    },
+    {
+      "english": "Take a deep breath, let go.",
+      "serbian": "Udahni duboko, pusti brige.",
+      "transliteration": "Udahni duboko, pusti brige.",
+      "category": "Health",
+      "generated_at": "2026-12-09T16:18:11.420213"
     }
   ],
-  "last_updated": "2026-12-09T06:53:09.638466"
+  "last_updated": "2026-12-09T16:18:11.420215"
 }
