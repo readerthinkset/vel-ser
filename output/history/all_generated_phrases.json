@@ -27299,7 +27299,28 @@
       "transliteration": "Patke veslaju zajedno, kao porodica.",
       "category": "Animals",
       "generated_at": "2026-12-10T00:27:35.538448"
+    },
+    {
+      "english": "Help, I’m choking, please call someone.",
+      "serbian": "Ugrožavam se, gušim se, zovite pomoć.",
+      "transliteration": "Ugrožavam se, gušim se, zovite pomoć.",
+      "category": "Emergency",
+      "generated_at": "2026-12-10T10:17:30.785058"
+    },
+    {
+      "english": "I cut my hand badly, it won’t stop.",
+      "serbian": "Sečem ruku, jako krvari, ne staje.",
+      "transliteration": "Sečem ruku, jako krvari, ne staje.",
+      "category": "Emergency",
+      "generated_at": "2026-12-10T10:17:30.785072"
+    },
+    {
+      "english": "Call an ambulance now, I’m having pain.",
+      "serbian": "Pozovite hitnu odmah, mnogo me boli.",
+      "transliteration": "Pozovite hitnu odmah, mnogo me boli.",
+      "category": "Emergency",
+      "generated_at": "2026-12-10T10:17:30.785073"
     }
   ],
-  "last_updated": "2026-12-10T00:27:35.538450"
+  "last_updated": "2026-12-10T10:17:30.785075"
 }
