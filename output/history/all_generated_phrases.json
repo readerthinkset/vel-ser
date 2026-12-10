@@ -27320,7 +27320,28 @@
       "transliteration": "Pozovite hitnu odmah, mnogo me boli.",
       "category": "Emergency",
       "generated_at": "2026-12-10T10:17:30.785073"
+    },
+    {
+      "english": "How much time do we have left?",
+      "serbian": "Koliko još vremena imamo?",
+      "transliteration": "Koliko još vremena imamo?",
+      "category": "Time",
+      "generated_at": "2026-12-10T17:56:04.766054"
+    },
+    {
+      "english": "I’ll be there in a few minutes.",
+      "serbian": "Biću tamo za nekoliko minuta.",
+      "transliteration": "Biću tamo za nekoliko minuta.",
+      "category": "Time",
+      "generated_at": "2026-12-10T17:56:04.766068"
+    },
+    {
+      "english": "Can we talk now, not later?",
+      "serbian": "Možemo sad, a ne kasnije?",
+      "transliteration": "Možemo sad, a ne kasnije?",
+      "category": "Time",
+      "generated_at": "2026-12-10T17:56:04.766069"
     }
   ],
-  "last_updated": "2026-12-10T10:17:30.785075"
+  "last_updated": "2026-12-10T17:56:04.766070"
 }
