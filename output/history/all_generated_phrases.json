@@ -27278,7 +27278,28 @@
       "transliteration": "Udahni duboko, pusti brige.",
       "category": "Health",
       "generated_at": "2026-12-09T16:18:11.420213"
+    },
+    {
+      "english": "A white swan glides across the lake.",
+      "serbian": "Beli labud klizi preko jezera.",
+      "transliteration": "Beli labud klizi preko jezera.",
+      "category": "Animals",
+      "generated_at": "2026-12-10T00:27:35.538435"
+    },
+    {
+      "english": "The raven watches, then flies off.",
+      "serbian": "Vranj gleda, pa odleti.",
+      "transliteration": "Vranj gleda, pa odleti.",
+      "category": "Animals",
+      "generated_at": "2026-12-10T00:27:35.538446"
+    },
+    {
+      "english": "A family of ducks paddles together.",
+      "serbian": "Patke veslaju zajedno, kao porodica.",
+      "transliteration": "Patke veslaju zajedno, kao porodica.",
+      "category": "Animals",
+      "generated_at": "2026-12-10T00:27:35.538448"
     }
   ],
-  "last_updated": "2026-12-09T16:18:11.420215"
+  "last_updated": "2026-12-10T00:27:35.538450"
 }
