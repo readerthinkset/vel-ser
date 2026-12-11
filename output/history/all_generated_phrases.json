@@ -27341,7 +27341,28 @@
       "transliteration": "Možemo sad, a ne kasnije?",
       "category": "Time",
       "generated_at": "2026-12-10T17:56:04.766069"
+    },
+    {
+      "english": "Speak up, even if it’s rough.",
+      "serbian": "Reci glasno, i ako je teško.",
+      "transliteration": "Reci glasno, i ako je teško.",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T02:59:02.162655"
+    },
+    {
+      "english": "Take your time, stay confident.",
+      "serbian": "Daj sebi vremena, budi siguran.",
+      "transliteration": "Daj sebi vremena, budi siguran.",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T02:59:02.162667"
+    },
+    {
+      "english": "I understand, even when I hesitate.",
+      "serbian": "Razumem, čak i kad zastanem.",
+      "transliteration": "Razumem, čak i kad zastanem.",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T02:59:02.162669"
     }
   ],
-  "last_updated": "2026-12-10T17:56:04.766070"
+  "last_updated": "2026-12-11T02:59:02.162671"
 }
