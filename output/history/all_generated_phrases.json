@@ -27362,7 +27362,28 @@
       "transliteration": "Razumem, čak i kad zastanem.",
       "category": "Confidence",
       "generated_at": "2026-12-11T02:59:02.162669"
+    },
+    {
+      "english": "Please speak more slowly, for me.",
+      "serbian": "Molim vas, govorite sporije, za mene.",
+      "transliteration": "Molim vas, gov-orite spori-je, za me-ne.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-11T11:29:55.723841"
+    },
+    {
+      "english": "I would like to pay by card.",
+      "serbian": "Želeo bih da platim karticom.",
+      "transliteration": "Zheleo bih da pla-tim kar-ti-com.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-11T11:29:55.723855"
+    },
+    {
+      "english": "Do you have this in a smaller size?",
+      "serbian": "Imate li ovo u manjoj veličini?",
+      "transliteration": "Ima-te li o-vo u ma-njoj ve-lič-i-ni?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-11T11:29:55.723857"
     }
   ],
-  "last_updated": "2026-12-11T02:59:02.162671"
+  "last_updated": "2026-12-11T11:29:55.723858"
 }
