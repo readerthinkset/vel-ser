@@ -27425,7 +27425,28 @@
       "transliteration": "Razmeni ideje, pa neka raste.",
       "category": "Creativity",
       "generated_at": "2026-12-12T02:59:05.446358"
+    },
+    {
+      "english": "Where can I get a coffee nearby?",
+      "serbian": "Gde mogu da nađem kafu, blizu?",
+      "transliteration": "Gde mogu da nadjem kafu, blizu?",
+      "category": "Travel",
+      "generated_at": "2026-12-12T11:48:22.639751"
+    },
+    {
+      "english": "Is there a nice park to walk?",
+      "serbian": "Ima li lep park za šetnju?",
+      "transliteration": "Ima li lep park za setnju?",
+      "category": "Travel",
+      "generated_at": "2026-12-12T11:48:22.639769"
+    },
+    {
+      "english": "Could you tell me the bus route?",
+      "serbian": "Možete li da mi kažete bus rutu?",
+      "transliteration": "Mozete li da mi kazete bus rutu?",
+      "category": "Travel",
+      "generated_at": "2026-12-12T11:48:22.639771"
     }
   ],
-  "last_updated": "2026-12-12T02:59:05.446359"
+  "last_updated": "2026-12-12T11:48:22.639773"
 }
