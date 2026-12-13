@@ -27509,7 +27509,28 @@
       "transliteration": "Hajde da se smejemo zajedno, kroz sve.",
       "category": "Relationships",
       "generated_at": "2026-12-13T09:32:37.783241"
+    },
+    {
+      "english": "How much is it in total?",
+      "serbian": "Koliko to sve košta?",
+      "transliteration": "Koliko to sve kosta?",
+      "category": "Shopping",
+      "generated_at": "2026-12-13T17:18:53.963720"
+    },
+    {
+      "english": "Can I get a receipt, please?",
+      "serbian": "Možete li mi dati račun, molim vas?",
+      "transliteration": "Mozete li mi dati racun, molim vas?",
+      "category": "Shopping",
+      "generated_at": "2026-12-13T17:18:53.963735"
+    },
+    {
+      "english": "Is it available in other colors?",
+      "serbian": "Da li dolazi u drugim bojama?",
+      "transliteration": "Da li dolazi u drugim bojama?",
+      "category": "Shopping",
+      "generated_at": "2026-12-13T17:18:53.963736"
     }
   ],
-  "last_updated": "2026-12-13T09:32:37.783243"
+  "last_updated": "2026-12-13T17:18:53.963737"
 }
