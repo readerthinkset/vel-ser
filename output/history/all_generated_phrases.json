@@ -27530,7 +27530,28 @@
       "transliteration": "Da li dolazi u drugim bojama?",
       "category": "Shopping",
       "generated_at": "2026-12-13T17:18:53.963736"
+    },
+    {
+      "english": "My dad makes breakfast on Sundays.",
+      "serbian": "Tata pravi doručak nedeljom.",
+      "transliteration": "Tata pravi doručak nedeljom.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-14T01:28:21.467379"
+    },
+    {
+      "english": "Mom hugs me when I'm upset.",
+      "serbian": "Mama me zagrli kad sam tužan.",
+      "transliteration": "Mama me zagrli kad sam tužan.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-14T01:28:21.467392"
+    },
+    {
+      "english": "My brother borrows my stuff again.",
+      "serbian": "Moj brat opet pozajmljuje moje stvari.",
+      "transliteration": "Moj brat opet pozajmljuje moje stvari.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-14T01:28:21.467394"
     }
   ],
-  "last_updated": "2026-12-13T17:18:53.963737"
+  "last_updated": "2026-12-14T01:28:21.467395"
 }
