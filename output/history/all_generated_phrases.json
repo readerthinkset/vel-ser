@@ -27614,7 +27614,28 @@
       "transliteration": "Guraj u pod, ostani miran.",
       "category": "Balance",
       "generated_at": "2026-12-15T07:12:05.949219"
+    },
+    {
+      "english": "Be brave, even when it’s messy.",
+      "serbian": "Budi hrabar, čak i kad je haos.",
+      "transliteration": "Budi hrabar, chak i kad je haos.",
+      "category": "Courage",
+      "generated_at": "2026-12-15T15:59:38.885777"
+    },
+    {
+      "english": "Do it anyway, despite the fear.",
+      "serbian": "Uradi to ipak, uprkos strahu.",
+      "transliteration": "Uradi to ipak, uprkos strahu.",
+      "category": "Courage",
+      "generated_at": "2026-12-15T15:59:38.885792"
+    },
+    {
+      "english": "Step up, your courage will follow.",
+      "serbian": "Ustani, hrabrost će doći.",
+      "transliteration": "Ustani, hrabrost će doći.",
+      "category": "Courage",
+      "generated_at": "2026-12-15T15:59:38.885794"
     }
   ],
-  "last_updated": "2026-12-15T07:12:05.949221"
+  "last_updated": "2026-12-15T15:59:38.885796"
 }
