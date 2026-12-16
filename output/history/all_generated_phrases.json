@@ -27698,7 +27698,28 @@
       "transliteration": "A-žu-ri-raj a-pli-ka-ci-je, i po-pre-vi gre-ške.",
       "category": "Technology",
       "generated_at": "2026-12-16T09:46:25.924127"
+    },
+    {
+      "english": "Breathe in slowly, and breathe out.",
+      "serbian": "Udahni polako, izdahni lagano.",
+      "transliteration": "U-dah-ni po-la-ko, iz-dah-ni la-ga-no.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-16T14:09:30.834838"
+    },
+    {
+      "english": "Unclench your jaw, loosen your face.",
+      "serbian": "Opusti vilicu, opusti i lice.",
+      "transliteration": "O-pu-sti vi-li-cu, o-pu-stii li-ce.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-16T14:09:30.834857"
+    },
+    {
+      "english": "Let your thoughts pass without chasing.",
+      "serbian": "Pusti misli da prođu, bez jurnjave.",
+      "transliteration": "Pus-ti mi-sli da pro-đu, bez jur-nja-ve.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-16T14:09:30.834860"
     }
   ],
-  "last_updated": "2026-12-16T09:46:25.924129"
+  "last_updated": "2026-12-16T14:09:30.834862"
 }
