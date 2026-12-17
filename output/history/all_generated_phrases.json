@@ -27761,7 +27761,28 @@
       "transliteration": "Daj vremena, slegnuće se.",
       "category": "Patience",
       "generated_at": "2026-12-17T02:09:11.084200"
+    },
+    {
+      "english": "Thank you, truly, for your time.",
+      "serbian": "Hvala ti, stvarno, na vremenu.",
+      "transliteration": "Hvala ti, stvar-no, na vre-me-nu.",
+      "category": "Kindness",
+      "generated_at": "2026-12-17T09:31:04.084630"
+    },
+    {
+      "english": "I hope this helps, even a little.",
+      "serbian": "Nadam se da će ovo pomoći, i malo.",
+      "transliteration": "Na-dam se da će o-vo po-mo-ći, i ma-lo.",
+      "category": "Kindness",
+      "generated_at": "2026-12-17T09:31:04.084643"
+    },
+    {
+      "english": "You’re doing great, I can tell.",
+      "serbian": "Radiš sjajno, vidim to.",
+      "transliteration": "Ra-diš sja-jno, vi-dim to.",
+      "category": "Kindness",
+      "generated_at": "2026-12-17T09:31:04.084645"
     }
   ],
-  "last_updated": "2026-12-17T02:09:11.084202"
+  "last_updated": "2026-12-17T09:31:04.084647"
 }
