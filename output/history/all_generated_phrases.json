@@ -27866,7 +27866,28 @@
       "transliteration": "Jednostavan obrok ukusi kao uteha.",
       "category": "Joy",
       "generated_at": "2026-12-18T15:59:58.479945"
+    },
+    {
+      "english": "What time is it exactly?",
+      "serbian": "Koliko je sad tačno sati?",
+      "transliteration": "Koliko je sad tačno sati?",
+      "category": "Time",
+      "generated_at": "2026-12-19T01:08:06.108368"
+    },
+    {
+      "english": "Meet me at six sharp.",
+      "serbian": "Dođi tačno u šest.",
+      "transliteration": "Dođi tačno u šest.",
+      "category": "Time",
+      "generated_at": "2026-12-19T01:08:06.108383"
+    },
+    {
+      "english": "I’ll call you after lunch.",
+      "serbian": "Nazvaću te posle ručka.",
+      "transliteration": "Nazvaću te posle ručka.",
+      "category": "Time",
+      "generated_at": "2026-12-19T01:08:06.108386"
     }
   ],
-  "last_updated": "2026-12-18T15:59:58.479948"
+  "last_updated": "2026-12-19T01:08:06.108388"
 }
