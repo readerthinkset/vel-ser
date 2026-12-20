@@ -27929,7 +27929,28 @@
       "transliteration": "Mir mi dolazi, bez truda.",
       "category": "Feelings",
       "generated_at": "2026-12-19T15:16:15.169480"
+    },
+    {
+      "english": "I’m craving something savory tonight.",
+      "serbian": "Žudim za nečim slanim večeras.",
+      "transliteration": "Žudim za nečim slanim večeras.",
+      "category": "Food",
+      "generated_at": "2026-12-20T00:38:59.201460"
+    },
+    {
+      "english": "This soup is so comforting, wow.",
+      "serbian": "Ova supa je baš umirujuća, stvarno.",
+      "transliteration": "Ova supa je baš umirujuća, stvarno.",
+      "category": "Food",
+      "generated_at": "2026-12-20T00:38:59.201474"
+    },
+    {
+      "english": "Please, make it less spicy.",
+      "serbian": "Molim vas, manje ljuto, samo.",
+      "transliteration": "Molim vas, manje ljuto, samo.",
+      "category": "Food",
+      "generated_at": "2026-12-20T00:38:59.201476"
     }
   ],
-  "last_updated": "2026-12-19T15:16:15.169482"
+  "last_updated": "2026-12-20T00:38:59.201479"
 }
