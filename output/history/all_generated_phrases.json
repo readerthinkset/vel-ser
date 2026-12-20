@@ -27950,7 +27950,28 @@
       "transliteration": "Molim vas, manje ljuto, samo.",
       "category": "Food",
       "generated_at": "2026-12-20T00:38:59.201476"
+    },
+    {
+      "english": "Thank you, I truly needed this.",
+      "serbian": "Hvala ti, ovo mi je baš trebalo.",
+      "transliteration": "Hvala ti, ovo mi je baš trebalo.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-20T09:12:48.775956"
+    },
+    {
+      "english": "Thanks for taking care of it.",
+      "serbian": "Hvala ti što si se pobrinuo za to.",
+      "transliteration": "Hvala ti što si se pobrinuo za to.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-20T09:12:48.775975"
+    },
+    {
+      "english": "I’m really thankful for your help.",
+      "serbian": "Jako sam zahvalan na tvojoj pomoći.",
+      "transliteration": "Jako sam zahvalan na tvojoj pomoći.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-20T09:12:48.775976"
     }
   ],
-  "last_updated": "2026-12-20T00:38:59.201479"
+  "last_updated": "2026-12-20T09:12:48.775978"
 }
