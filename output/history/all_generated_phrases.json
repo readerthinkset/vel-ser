@@ -27992,7 +27992,28 @@
       "transliteration": "Trud ti se računa, svaki put.",
       "category": "Confidence",
       "generated_at": "2026-12-20T15:29:23.060316"
+    },
+    {
+      "english": "Let’s sync on the plan, now.",
+      "serbian": "Hajde da se uskladimo oko plana, sada.",
+      "transliteration": "Haide da se uskladimo oko plana, sada.",
+      "category": "Work",
+      "generated_at": "2026-12-21T01:03:18.998851"
+    },
+    {
+      "english": "Can you share your latest notes?",
+      "serbian": "Možeš li da podeliš svoje najnovije beleške?",
+      "transliteration": "Možeš li da podeliš svoje najnovije beleške?",
+      "category": "Work",
+      "generated_at": "2026-12-21T01:03:18.998862"
+    },
+    {
+      "english": "Who owns this task from start?",
+      "serbian": "Ko je zadužen za ovaj zadatak od početka?",
+      "transliteration": "Ko je zadužen za ovaj zadatak od početka?",
+      "category": "Work",
+      "generated_at": "2026-12-21T01:03:18.998864"
     }
   ],
-  "last_updated": "2026-12-20T15:29:23.060318"
+  "last_updated": "2026-12-21T01:03:18.998866"
 }
