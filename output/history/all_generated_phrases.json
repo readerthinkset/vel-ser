@@ -28076,7 +28076,28 @@
       "transliteration": "Mislim da će padati kiša kasnije.",
       "category": "Weather",
       "generated_at": "2026-12-22T03:12:00.801477"
+    },
+    {
+      "english": "A golden finch sings from the branch.",
+      "serbian": "Zlatni zeba pjeva s grane.",
+      "transliteration": "Zlatni zeba peva s grane.",
+      "category": "Animals",
+      "generated_at": "2026-12-22T09:59:34.079344"
+    },
+    {
+      "english": "A calm turtle slowly reaches the water.",
+      "serbian": "Mirna kornjača polako stiže do vode.",
+      "transliteration": "Mirna kornjača polako stiže do vode.",
+      "category": "Animals",
+      "generated_at": "2026-12-22T09:59:34.079355"
+    },
+    {
+      "english": "A sneaky cat stalks the hallway quietly.",
+      "serbian": "Ukradljiva mačka tiho vreba hodnik.",
+      "transliteration": "Ukradljiva mačka tiho vreba hodnik.",
+      "category": "Animals",
+      "generated_at": "2026-12-22T09:59:34.079357"
     }
   ],
-  "last_updated": "2026-12-22T03:12:00.801480"
+  "last_updated": "2026-12-22T09:59:34.079360"
 }
