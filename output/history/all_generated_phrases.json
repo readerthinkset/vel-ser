@@ -28202,7 +28202,28 @@
       "transliteration": "PO-dvu-či KLJU-čnu reč, pa pre-VÉ-di.",
       "category": "Education",
       "generated_at": "2026-12-24T02:21:41.518018"
+    },
+    {
+      "english": "I’m browsing for something casual today.",
+      "serbian": "Razgledam nešto za svakodnevno, danas.",
+      "transliteration": "Razgledam nešto za svakodnevno, danas.",
+      "category": "Shopping",
+      "generated_at": "2026-12-24T10:01:16.250220"
+    },
+    {
+      "english": "Do you have similar items nearby?",
+      "serbian": "Imate li slične stvari ovde?",
+      "transliteration": "Imate li slične stvari ovde?",
+      "category": "Shopping",
+      "generated_at": "2026-12-24T10:01:16.250232"
+    },
+    {
+      "english": "Is this made in Serbia?",
+      "serbian": "Da li je ovo proizvedeno u Srbiji?",
+      "transliteration": "Da li je ovo proizvedeno u Srbiji?",
+      "category": "Shopping",
+      "generated_at": "2026-12-24T10:01:16.250234"
     }
   ],
-  "last_updated": "2026-12-24T02:21:41.518020"
+  "last_updated": "2026-12-24T10:01:16.250236"
 }
