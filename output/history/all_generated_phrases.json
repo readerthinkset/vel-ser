@@ -28181,7 +28181,28 @@
       "transliteration": "I kad si umoran, nastavi ipak",
       "category": "Perseverance",
       "generated_at": "2026-12-23T16:57:01.762956"
+    },
+    {
+      "english": "Repeat after me, without rushing.",
+      "serbian": "Ponovi za mnom, bez žurbe.",
+      "transliteration": "PON-o-vi za mnó-m, bez ŽUR-be.",
+      "category": "Education",
+      "generated_at": "2026-12-24T02:21:41.518002"
+    },
+    {
+      "english": "Let’s read this sentence together.",
+      "serbian": "Hajde da pročitamo ovu rečenicu.",
+      "transliteration": "HAY-de da pro-CHÍ-ta-mo ovu re-ĆE-ni-cu.",
+      "category": "Education",
+      "generated_at": "2026-12-24T02:21:41.518017"
+    },
+    {
+      "english": "Underline the key word, then translate.",
+      "serbian": "Podvuci ključnu reč, pa prevedi.",
+      "transliteration": "PO-dvu-či KLJU-čnu reč, pa pre-VÉ-di.",
+      "category": "Education",
+      "generated_at": "2026-12-24T02:21:41.518018"
     }
   ],
-  "last_updated": "2026-12-23T16:57:01.762957"
+  "last_updated": "2026-12-24T02:21:41.518020"
 }
