@@ -28223,7 +28223,28 @@
       "transliteration": "Da li je ovo proizvedeno u Srbiji?",
       "category": "Shopping",
       "generated_at": "2026-12-24T10:01:16.250234"
+    },
+    {
+      "english": "Turn right at the intersection, please.",
+      "serbian": "Skrenite desno na raskrsnici, molim vas.",
+      "transliteration": "Skrenite desno na raskrsnici, molim vas",
+      "category": "Directions",
+      "generated_at": "2026-12-24T16:56:14.258074"
+    },
+    {
+      "english": "Go straight, then take the first left.",
+      "serbian": "Idite pravo, pa skrenite na prvu lijevo.",
+      "transliteration": "Idite pravo, pa skrenite na prvu lijevo",
+      "category": "Directions",
+      "generated_at": "2026-12-24T16:56:14.258086"
+    },
+    {
+      "english": "Walk to the corner, then stop.",
+      "serbian": "Idite do ugla, pa stanite.",
+      "transliteration": "Idite do ugla, pa stanite",
+      "category": "Directions",
+      "generated_at": "2026-12-24T16:56:14.258088"
     }
   ],
-  "last_updated": "2026-12-24T10:01:16.250236"
+  "last_updated": "2026-12-24T16:56:14.258090"
 }
