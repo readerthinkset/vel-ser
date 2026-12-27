@@ -28412,7 +28412,28 @@
       "transliteration": "Oplaknem lice hladnom vodom.",
       "category": "Daily Routine",
       "generated_at": "2026-12-27T10:00:13.315949"
+    },
+    {
+      "english": "Hi! How are you doing today?",
+      "serbian": "Zdravo! Kako si danas?",
+      "transliteration": "Zdravo! Kako si danas?",
+      "category": "Greetings",
+      "generated_at": "2026-12-27T16:44:31.976732"
+    },
+    {
+      "english": "Hello, I’m glad to meet you.",
+      "serbian": "Zdravo, drago mi je da se upoznamo.",
+      "transliteration": "Zdravo, drago mi je da se upoznamo.",
+      "category": "Greetings",
+      "generated_at": "2026-12-27T16:44:31.976746"
+    },
+    {
+      "english": "Good morning, hope your day goes well.",
+      "serbian": "Dobro jutro, želim ti lep dan.",
+      "transliteration": "Dobro jutro, želim ti lep dan.",
+      "category": "Greetings",
+      "generated_at": "2026-12-27T16:44:31.976748"
     }
   ],
-  "last_updated": "2026-12-27T10:00:13.315951"
+  "last_updated": "2026-12-27T16:44:31.976751"
 }
