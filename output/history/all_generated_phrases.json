@@ -28391,7 +28391,28 @@
       "transliteration": "Prati radoznalost, vodi te negde.",
       "category": "Creativity",
       "generated_at": "2026-12-27T01:19:38.147181"
+    },
+    {
+      "english": "I wake up, then check the time.",
+      "serbian": "Probudio sam se, pa proverim vreme.",
+      "transliteration": "Probudio sam se, pa proverim vreme.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-27T10:00:13.315932"
+    },
+    {
+      "english": "I look out the window, slowly.",
+      "serbian": "Bacim pogled kroz prozor, polako.",
+      "transliteration": "Bacim pogled kroz prozor, polako.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-27T10:00:13.315947"
+    },
+    {
+      "english": "I splash water on my face.",
+      "serbian": "Oplaknem lice hladnom vodom.",
+      "transliteration": "Oplaknem lice hladnom vodom.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-27T10:00:13.315949"
     }
   ],
-  "last_updated": "2026-12-27T01:19:38.147182"
+  "last_updated": "2026-12-27T10:00:13.315951"
 }
