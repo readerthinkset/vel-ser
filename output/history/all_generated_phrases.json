@@ -28433,7 +28433,28 @@
       "transliteration": "Dobro jutro, želim ti lep dan.",
       "category": "Greetings",
       "generated_at": "2026-12-27T16:44:31.976748"
+    },
+    {
+      "english": "Can you show me on the map, please?",
+      "serbian": "Možete li mi pokazati na mapi?",
+      "transliteration": "Možete li mi pokazati na mapi?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-28T02:00:28.322588"
+    },
+    {
+      "english": "Where is the bus stop, near here?",
+      "serbian": "Gde je najbliža autobuska stanica?",
+      "transliteration": "Gde je najbliža autobuska stanica?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-28T02:00:28.322601"
+    },
+    {
+      "english": "How long does it take to get there?",
+      "serbian": "Koliko treba da se stigne tamo?",
+      "transliteration": "Koliko treba da se stigne tamo?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-28T02:00:28.322603"
     }
   ],
-  "last_updated": "2026-12-27T16:44:31.976751"
+  "last_updated": "2026-12-28T02:00:28.322605"
 }
