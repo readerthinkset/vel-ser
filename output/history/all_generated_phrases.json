@@ -28580,7 +28580,28 @@
       "transliteration": "Zahvalan sam ti na brzom odgovoru.",
       "category": "Gratitude",
       "generated_at": "2026-12-30T02:34:12.591775"
+    },
+    {
+      "english": "Rain drums softly on the window.",
+      "serbian": "Kiša tiho bubnja na prozoru.",
+      "transliteration": "Kisha tiho bubnja na prozoru",
+      "category": "Nature",
+      "generated_at": "2026-12-30T10:30:22.708229"
+    },
+    {
+      "english": "The forest smells fresh after rain.",
+      "serbian": "Šuma miriše sveže posle kiše.",
+      "transliteration": "Suma mirishe sveze posle kiše",
+      "category": "Nature",
+      "generated_at": "2026-12-30T10:30:22.708243"
+    },
+    {
+      "english": "I feel the cold breeze on my neck.",
+      "serbian": "Osetim hladan povetarac na vratu.",
+      "transliteration": "Osetim hladan povetarac na vratu",
+      "category": "Nature",
+      "generated_at": "2026-12-30T10:30:22.708245"
     }
   ],
-  "last_updated": "2026-12-30T02:34:12.591777"
+  "last_updated": "2026-12-30T10:30:22.708247"
 }
