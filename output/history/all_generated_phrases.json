@@ -28559,7 +28559,28 @@
       "transliteration": "Drugovi se pojave, i ja procvetam.",
       "category": "Happiness",
       "generated_at": "2026-12-29T17:38:26.685308"
+    },
+    {
+      "english": "Thank you, I really needed this.",
+      "serbian": "Hvala ti, stvarno mi je trebalo ovo.",
+      "transliteration": "Hvala ti, stvarno mi je trebalo ovo.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-30T02:34:12.591758"
+    },
+    {
+      "english": "Thanks so much, you helped me a lot.",
+      "serbian": "Hvala ti mnogo, baš si mi pomogao.",
+      "transliteration": "Hvala ti mnogo, baš si mi pomogao.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-30T02:34:12.591774"
+    },
+    {
+      "english": "I’m grateful for your quick response.",
+      "serbian": "Zahvalan sam ti na brzom odgovoru.",
+      "transliteration": "Zahvalan sam ti na brzom odgovoru.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-30T02:34:12.591775"
     }
   ],
-  "last_updated": "2026-12-29T17:38:26.685310"
+  "last_updated": "2026-12-30T02:34:12.591777"
 }
