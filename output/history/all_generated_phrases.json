@@ -28601,7 +28601,28 @@
       "transliteration": "Osetim hladan povetarac na vratu",
       "category": "Nature",
       "generated_at": "2026-12-30T10:30:22.708245"
+    },
+    {
+      "english": "How are you doing today?",
+      "serbian": "Kako si danas?",
+      "transliteration": "Kako si danas?",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-30T17:23:53.883810"
+    },
+    {
+      "english": "I’m running a bit late.",
+      "serbian": "Malo kasnim.",
+      "transliteration": "Malo kasnim.",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-30T17:23:53.883824"
+    },
+    {
+      "english": "Can you repeat that, please?",
+      "serbian": "Možeš ponovo, molim te?",
+      "transliteration": "Možeš ponovo, molim te?",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-30T17:23:53.883826"
     }
   ],
-  "last_updated": "2026-12-30T10:30:22.708247"
+  "last_updated": "2026-12-30T17:23:53.883827"
 }
