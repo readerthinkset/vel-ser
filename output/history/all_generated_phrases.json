@@ -28664,7 +28664,28 @@
       "transliteration": "Naruči hranu lako, bez zapinjanja.",
       "category": "Purpose",
       "generated_at": "2026-12-31T10:29:38.722043"
+    },
+    {
+      "english": "Know your limits before you swipe.",
+      "serbian": "Znaј svoјe granice pre nego platiš.",
+      "transliteration": "Znaj svoje granice pre nego platiš.",
+      "category": "Finance",
+      "generated_at": "2026-12-31T17:36:57.322148"
+    },
+    {
+      "english": "Keep an eye on your account balance.",
+      "serbian": "Pazi na stanje na računu.",
+      "transliteration": "Pazi na stanje na računu.",
+      "category": "Finance",
+      "generated_at": "2026-12-31T17:36:57.322163"
+    },
+    {
+      "english": "Round up purchases, save the difference.",
+      "serbian": "Zaokruži kupovine, sačuvaj razliku.",
+      "transliteration": "Zaokruži kupovine, sačuvaj razliku.",
+      "category": "Finance",
+      "generated_at": "2026-12-31T17:36:57.322165"
     }
   ],
-  "last_updated": "2026-12-31T10:29:38.722045"
+  "last_updated": "2026-12-31T17:36:57.322167"
 }
