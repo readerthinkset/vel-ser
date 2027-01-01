@@ -28706,7 +28706,28 @@
       "transliteration": "Želim da budem s tobom večeras.",
       "category": "Love",
       "generated_at": "2027-01-01T02:35:01.750885"
+    },
+    {
+      "english": "I’ll take this, please, without onions.",
+      "serbian": "Uzećу ovo, molim, bez luka.",
+      "transliteration": "U-ze-chu o-vo, mo-lim, bez lu-ka.",
+      "category": "Restaurant",
+      "generated_at": "2027-01-01T10:53:02.794048"
+    },
+    {
+      "english": "Could we get a table for two?",
+      "serbian": "Možemo li dobiti sto za dvoje?",
+      "transliteration": "Mo-že-mo li do-bi-ti sto za dve-o.",
+      "category": "Restaurant",
+      "generated_at": "2027-01-01T10:53:02.794061"
+    },
+    {
+      "english": "What do you have that’s not fried?",
+      "serbian": "Imate li nešto što nije prženo?",
+      "transliteration": "I-ma-te li nešto što ni-je prže-no?",
+      "category": "Restaurant",
+      "generated_at": "2027-01-01T10:53:02.794063"
     }
   ],
-  "last_updated": "2027-01-01T02:35:01.750887"
+  "last_updated": "2027-01-01T10:53:02.794065"
 }
