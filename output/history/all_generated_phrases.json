@@ -28727,7 +28727,28 @@
       "transliteration": "I-ma-te li nešto što ni-je prže-no?",
       "category": "Restaurant",
       "generated_at": "2027-01-01T10:53:02.794063"
+    },
+    {
+      "english": "Start with a simple greeting, every day.",
+      "serbian": "Započni s jednostavnim pozdravom, svaki dan.",
+      "transliteration": "Započni s jednostavnim pozdravom, svaki dan.",
+      "category": "Growth",
+      "generated_at": "2027-01-01T17:50:12.916263"
+    },
+    {
+      "english": "Ask how to say this, please.",
+      "serbian": "Pitajte kako se kaže ovo, molim vas.",
+      "transliteration": "Pitajte kako se kaže ovo, molim vas.",
+      "category": "Growth",
+      "generated_at": "2027-01-01T17:50:12.916276"
+    },
+    {
+      "english": "Don’t worry, you’re making progress.",
+      "serbian": "Ne brini, napreduješ.",
+      "transliteration": "Ne brini, napreduješ.",
+      "category": "Growth",
+      "generated_at": "2027-01-01T17:50:12.916278"
     }
   ],
-  "last_updated": "2027-01-01T10:53:02.794065"
+  "last_updated": "2027-01-01T17:50:12.916280"
 }
