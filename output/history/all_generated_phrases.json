@@ -28769,7 +28769,28 @@
       "transliteration": "Odmori se, pa se vrati poslu.",
       "category": "Perseverance",
       "generated_at": "2027-01-02T02:32:38.879547"
+    },
+    {
+      "english": "Can you take care of this part?",
+      "serbian": "Možeš li preuzeti ovaj deo?",
+      "transliteration": "Mozhes li preuzeti ovaj deo?",
+      "category": "Work",
+      "generated_at": "2027-01-02T10:06:41.990271"
+    },
+    {
+      "english": "Who will test the changes today?",
+      "serbian": "Ko će danas testirati izmene?",
+      "transliteration": "Ko ce danas testirati izmene?",
+      "category": "Work",
+      "generated_at": "2027-01-02T10:06:41.990284"
+    },
+    {
+      "english": "Please share the files with the team.",
+      "serbian": "Pošalji fajlove timu, molim te.",
+      "transliteration": "Poshali fajlove timu, molim te.",
+      "category": "Work",
+      "generated_at": "2027-01-02T10:06:41.990286"
     }
   ],
-  "last_updated": "2027-01-02T02:32:38.879549"
+  "last_updated": "2027-01-02T10:06:41.990287"
 }
